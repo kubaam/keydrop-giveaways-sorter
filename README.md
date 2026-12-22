@@ -16,7 +16,7 @@ A Chrome extension for KeyDrop users that groups the depositor giveaways list by
 
 ## Quick start
 
-1. Get the code (or use **Code > Download ZIP** and extract it):
+1. Download the zip from the [latest release](https://github.com/kubaam/keydrop-giveaways-sorter/releases/latest) and extract it, or clone the code:
 
    ```
    git clone https://github.com/kubaam/keydrop-giveaways-sorter.git
@@ -100,3 +100,7 @@ Check that the site is in English and that the tab is visible. After a site erro
 ## Contributing
 
 Issues and pull requests are welcome.
+
+## License
+
+[MIT](LICENSE)
